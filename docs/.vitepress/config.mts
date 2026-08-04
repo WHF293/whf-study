@@ -1,0 +1,629 @@
+import { defineConfig } from "vitepress";
+
+export default defineConfig({
+  title: "老王学习记录",
+  description:
+    "源码学习与框架笔记：pi / oh-my-pi / opencode / LangChain / Next.js 等",
+
+  // HTML head 标签
+  head: [
+    ["link", { rel: "icon", href: "/pwa/icon-192.png" }],
+    ["link", { rel: "apple-touch-icon", href: "/pwa/icon-192.png" }],
+    ["meta", { name: "theme-color", content: "#00BFFF" }],
+  ],
+
+  // 本地直接根路径访问，后续部署到子目录时再改
+  base: "/whf-study",
+
+  // 将各系列首页文件（README.md / 00-目录索引.md）重写为目录 index
+  // 使 /series/ 形式的 URL 可直达系列首页，避免 404
+  rewrites: {
+    "deepagents/README.md": "deepagents/index.md",
+    "langchainjs/README.md": "langchainjs/index.md",
+    "langgraph/README.md": "langgraph/index.md",
+    "nextjs/README.md": "nextjs/index.md",
+    "tanstack-start/README.md": "tanstack-start/index.md",
+    "python/00-目录索引.md": "python/index.md",
+    "ReactNative/00-目录索引.md": "ReactNative/index.md",
+    "agent-design-patterns/00-目录索引.md": "agent-design-patterns/index.md",
+  },
+
+  // 主题配置
+  themeConfig: {
+    // 网站标题
+    siteTitle: "老王学习记录",
+
+    // 导航栏
+    nav: [
+      { text: "首页", link: "/" },
+      {
+        text: "源码学习",
+        items: [
+          { text: "Pi", link: "/pi/" },
+          { text: "opencode", link: "/opencode/" },
+        ],
+      },
+      {
+        text: "Agent 框架",
+        items: [
+          { text: "LangChain.js", link: "/langchainjs/" },
+          { text: "LangGraph", link: "/langgraph/" },
+          { text: "DeepAgents", link: "/deepagents/" },
+          { text: "智能体设计模式", link: "/agent-design-patterns/" },
+        ],
+      },
+      {
+        text: "全栈框架",
+        items: [
+          { text: "Next.js", link: "/nextjs/" },
+          { text: "TanStack Start", link: "/tanstack-start/" },
+        ],
+      },
+      {
+        text: "语言 & 客户端",
+        items: [
+          { text: "Python", link: "/python/" },
+          { text: "React Native", link: "/ReactNative/" },
+        ],
+      },
+    ],
+
+    // 侧边栏
+    sidebar: {
+      "/pi/": [
+        {
+          text: "概览",
+          items: [{ text: "Pi 源码学习文档", link: "/pi/" }],
+        },
+        {
+          text: "高层概览",
+          items: [
+            { text: "01-pi-ai：统一 LLM API", link: "/pi/01-pi-ai" },
+            {
+              text: "02-pi-agent-core：Agent 运行时",
+              link: "/pi/02-pi-agent-core",
+            },
+            {
+              text: "03-pi-coding-agent：编码 Agent CLI",
+              link: "/pi/03-pi-coding-agent",
+            },
+            { text: "04-pi-tui：终端 UI 库", link: "/pi/04-pi-tui" },
+            { text: "05-pi-server：实验性服务器", link: "/pi/05-pi-server" },
+            { text: "06-pi-evals：行为评估", link: "/pi/06-pi-evals" },
+            {
+              text: "07-pi-storage-sqlite-node：SQLite 存储",
+              link: "/pi/07-pi-storage-sqlite-node",
+            },
+          ],
+        },
+        {
+          text: "源码深挖 deep-dive",
+          items: [
+            {
+              text: "01-Provider 抽象与流式事件",
+              link: "/pi/deep-dive/01-provider-stream-events",
+            },
+            {
+              text: "02-AgentMessage 与消息循环",
+              link: "/pi/deep-dive/02-agent-message-loop-steering",
+            },
+            {
+              text: "03-coding-agent 内部实现",
+              link: "/pi/deep-dive/03-coding-agent-internals",
+            },
+          ],
+        },
+      ],
+
+      "/opencode/": [{ text: "opencode 源码学习", link: "/opencode/" }],
+
+      "/agent-design-patterns/": [
+        {
+          text: "概览",
+          items: [
+            { text: "目录索引", link: "/agent-design-patterns/" },
+            {
+              text: "前言：智能体设计模式",
+              link: "/agent-design-patterns/00-智能体设计模式",
+            },
+          ],
+        },
+        {
+          text: "第一部分：核心模式",
+          items: [
+            {
+              text: "第 1 章：提示词链",
+              link: "/agent-design-patterns/01-提示词链",
+            },
+            {
+              text: "第 2 章：路由",
+              link: "/agent-design-patterns/02-路由决策",
+            },
+            {
+              text: "第 3 章：并行化",
+              link: "/agent-design-patterns/03-并行执行",
+            },
+            {
+              text: "第 4 章：反思",
+              link: "/agent-design-patterns/04-反思优化",
+            },
+            {
+              text: "第 5 章：工具使用",
+              link: "/agent-design-patterns/05-工具调用",
+            },
+            {
+              text: "第 6 章：规划",
+              link: "/agent-design-patterns/06-任务规划",
+            },
+            {
+              text: "第 7 章：多智能体协作",
+              link: "/agent-design-patterns/07-多智能体协作",
+            },
+          ],
+        },
+        {
+          text: "第二部分：认知机制",
+          items: [
+            {
+              text: "第 8 章：记忆管理",
+              link: "/agent-design-patterns/08-记忆管理",
+            },
+            {
+              text: "第 9 章：学习和适应",
+              link: "/agent-design-patterns/09-学习与适应",
+            },
+            {
+              text: "第 10 章：模型上下文协议 (MCP)",
+              link: "/agent-design-patterns/10-模型上下文协议MCP",
+            },
+            {
+              text: "第 11 章：目标设定与监控",
+              link: "/agent-design-patterns/11-目标设定与监控",
+            },
+          ],
+        },
+        {
+          text: "第三部分：容错与扩展",
+          items: [
+            {
+              text: "第 12 章：异常处理和恢复",
+              link: "/agent-design-patterns/12-异常处理与恢复",
+            },
+            {
+              text: "第 13 章：人机协同",
+              link: "/agent-design-patterns/13-人机协同",
+            },
+            {
+              text: "第 14 章：知识检索（RAG）",
+              link: "/agent-design-patterns/14-知识检索RAG",
+            },
+          ],
+        },
+        {
+          text: "第四部分：高级架构",
+          items: [
+            {
+              text: "第 15 章：智能体间通信（A2A）",
+              link: "/agent-design-patterns/15-智能体间通信A2A",
+            },
+            {
+              text: "第 16 章：资源感知优化",
+              link: "/agent-design-patterns/16-资源感知优化",
+            },
+            {
+              text: "第 17 章：推理技术",
+              link: "/agent-design-patterns/17-推理技术",
+            },
+            {
+              text: "第 18 章：Guardrails/安全模式",
+              link: "/agent-design-patterns/18-安全护栏模式",
+            },
+            {
+              text: "第 19 章：评估和监控",
+              link: "/agent-design-patterns/19-评估与监控",
+            },
+            {
+              text: "第 20 章：优先级排序",
+              link: "/agent-design-patterns/20-优先级管理",
+            },
+            {
+              text: "第 21 章：探索和发现",
+              link: "/agent-design-patterns/21-探索与发现",
+            },
+          ],
+        },
+        {
+          text: "附录",
+          items: [
+            { text: "结论", link: "/agent-design-patterns/22-结论" },
+            { text: "术语表", link: "/agent-design-patterns/23-术语表" },
+            { text: "术语索引", link: "/agent-design-patterns/24-术语索引" },
+            {
+              text: "常见问题解答",
+              link: "/agent-design-patterns/25-常见问题解答",
+            },
+            {
+              text: "附录 A：高级提示技术",
+              link: "/agent-design-patterns/A-高级提示技术",
+            },
+            {
+              text: "附录 B：AI 智能体交互",
+              link: "/agent-design-patterns/B-AI智能体交互",
+            },
+            {
+              text: "附录 C：智能体框架概览",
+              link: "/agent-design-patterns/C-智能体框架概览",
+            },
+            {
+              text: "附录 D：使用 AgentSpace 构建智能体",
+              link: "/agent-design-patterns/D-使用AgentSpace构建智能体",
+            },
+            {
+              text: "附录 E：命令行 AI 智能体",
+              link: "/agent-design-patterns/E-命令行AI智能体",
+            },
+            {
+              text: "附录 F：智能体推理引擎剖析",
+              link: "/agent-design-patterns/F-智能体推理引擎剖析",
+            },
+            {
+              text: "附录 G：编程实现智能体",
+              link: "/agent-design-patterns/G-编程实现智能体",
+            },
+          ],
+        },
+      ],
+
+      "/deepagents/": [
+        {
+          text: "概览",
+          items: [{ text: "DeepAgents 学习笔记", link: "/deepagents/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 入门与核心概念",
+              link: "/deepagents/01-introduction",
+            },
+            {
+              text: "02 - 快速开始与中间件架构",
+              link: "/deepagents/02-quickstart-architecture",
+            },
+            {
+              text: "03 - 规划与文件系统",
+              link: "/deepagents/03-planning-filesystem",
+            },
+            { text: "04 - 子代理委派", link: "/deepagents/04-subagents" },
+            {
+              text: "05 - 自定义扩展与实战",
+              link: "/deepagents/05-customize-deploy",
+            },
+          ],
+        },
+      ],
+
+      "/langchainjs/": [
+        {
+          text: "概览",
+          items: [{ text: "LangChain.js 学习笔记", link: "/langchainjs/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 入门与核心概念",
+              link: "/langchainjs/01-introduction",
+            },
+            { text: "02 - 核心组件", link: "/langchainjs/02-core-components" },
+            {
+              text: "03 - LCEL 链式调用与结构化输出",
+              link: "/langchainjs/03-lcel-chains",
+            },
+            { text: "04 - 工具与智能体", link: "/langchainjs/04-tools-agents" },
+            {
+              text: "05 - RAG 检索增强与记忆",
+              link: "/langchainjs/05-rag-memory",
+            },
+          ],
+        },
+      ],
+
+      "/langgraph/": [
+        {
+          text: "概览",
+          items: [{ text: "LangGraph 学习笔记", link: "/langgraph/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            { text: "01 - 入门与核心概念", link: "/langgraph/01-introduction" },
+            {
+              text: "02 - 状态与 Reducer",
+              link: "/langgraph/02-state-and-reducers",
+            },
+            {
+              text: "03 - 节点、边与条件路由",
+              link: "/langgraph/03-nodes-edges-routing",
+            },
+            { text: "04 - Agent 与工具", link: "/langgraph/04-agent-tools" },
+            { text: "05 - 持久化与记忆", link: "/langgraph/05-persistence" },
+            { text: "06 - 人机协作", link: "/langgraph/06-human-in-the-loop" },
+            { text: "07 - 流式输出", link: "/langgraph/07-streaming" },
+            { text: "08 - 多 Agent 编排", link: "/langgraph/08-multi-agent" },
+          ],
+        },
+      ],
+
+      "/nextjs/": [
+        {
+          text: "概览",
+          items: [{ text: "Next.js 学习笔记", link: "/nextjs/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            { text: "01 - 入门与核心概念", link: "/nextjs/01-introduction" },
+            { text: "02 - 项目创建与配置", link: "/nextjs/02-project-setup" },
+            { text: "03 - 路由系统", link: "/nextjs/03-routing" },
+            {
+              text: "04 - 布局与特殊文件",
+              link: "/nextjs/04-layouts-and-special-files",
+            },
+            {
+              text: "05 - Server/Client 组件",
+              link: "/nextjs/05-server-client-components",
+            },
+            { text: "06 - 数据获取与缓存", link: "/nextjs/06-data-fetching" },
+            { text: "07 - 渲染策略", link: "/nextjs/07-rendering" },
+            {
+              text: "08 - Route Handlers 与 Middleware",
+              link: "/nextjs/08-route-handlers-middleware",
+            },
+            {
+              text: "09 - 样式/图片/字体/SEO",
+              link: "/nextjs/09-styling-images-fonts-seo",
+            },
+            { text: "10 - 部署与生产", link: "/nextjs/10-deployment" },
+          ],
+        },
+      ],
+
+      "/tanstack-start/": [
+        {
+          text: "概览",
+          items: [
+            { text: "TanStack Start 学习笔记", link: "/tanstack-start/" },
+          ],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 入门与核心概念",
+              link: "/tanstack-start/01-introduction",
+            },
+            {
+              text: "02 - 项目创建与配置",
+              link: "/tanstack-start/02-project-setup",
+            },
+            { text: "03 - 路由系统", link: "/tanstack-start/03-routing" },
+            {
+              text: "04 - 文件约定与布局",
+              link: "/tanstack-start/04-file-conventions-layouts",
+            },
+            {
+              text: "05 - Server Functions",
+              link: "/tanstack-start/05-server-functions",
+            },
+            {
+              text: "06 - 数据加载与 loader",
+              link: "/tanstack-start/06-data-loading",
+            },
+            {
+              text: "07 - 渲染与 SSR",
+              link: "/tanstack-start/07-rendering-ssr",
+            },
+            {
+              text: "08 - API Routes 与 Middleware",
+              link: "/tanstack-start/08-api-routes-middleware",
+            },
+            {
+              text: "09 - 样式/Meta/资源",
+              link: "/tanstack-start/09-styling-meta-resources",
+            },
+            { text: "10 - 部署与生产", link: "/tanstack-start/10-deployment" },
+          ],
+        },
+      ],
+
+      "/python/": [
+        {
+          text: "概览",
+          items: [{ text: "Python 学习笔记", link: "/python/" }],
+        },
+        {
+          text: "基础语法篇",
+          items: [
+            {
+              text: "01 - 环境搭建与第一个程序",
+              link: "/python/01-环境搭建与第一个程序",
+            },
+            { text: "02 - 变量与数据类型", link: "/python/02-变量与数据类型" },
+            { text: "03 - 字符串详解", link: "/python/03-字符串详解" },
+            { text: "04 - 列表与元组", link: "/python/04-列表与元组" },
+            { text: "05 - 字典与集合", link: "/python/05-字典与集合" },
+            { text: "06 - 流程控制", link: "/python/06-流程控制" },
+            { text: "07 - 函数基础", link: "/python/07-函数基础" },
+            {
+              text: "08 - 输入输出与文件操作",
+              link: "/python/08-输入输出与文件操作",
+            },
+          ],
+        },
+        {
+          text: "高级特性篇",
+          items: [
+            { text: "09 - 面向对象编程", link: "/python/09-面向对象编程" },
+            { text: "10 - 异常处理", link: "/python/10-异常处理" },
+            { text: "11 - 模块与包", link: "/python/11-模块与包" },
+            {
+              text: "12 - 推导式与内置函数",
+              link: "/python/12-推导式与内置函数",
+            },
+            { text: "13 - 迭代器与生成器", link: "/python/13-迭代器与生成器" },
+            { text: "14 - 装饰器", link: "/python/14-装饰器" },
+            { text: "15 - 上下文管理器", link: "/python/15-上下文管理器" },
+            { text: "16 - 类型提示", link: "/python/16-类型提示" },
+            { text: "17 - 异步编程", link: "/python/17-异步编程" },
+            { text: "18 - 常用标准库速览", link: "/python/18-常用标准库速览" },
+          ],
+        },
+      ],
+
+      "/ReactNative/": [
+        {
+          text: "概览",
+          items: [{ text: "React Native 学习笔记", link: "/ReactNative/" }],
+        },
+        {
+          text: "基础篇",
+          items: [
+            {
+              text: "01 - RN 与 Expo 入门",
+              link: "/ReactNative/01-RN与Expo入门",
+            },
+            { text: "02 - 核心组件", link: "/ReactNative/02-核心组件" },
+            {
+              text: "03 - 样式与 StyleSheet",
+              link: "/ReactNative/03-样式与StyleSheet",
+            },
+            { text: "04 - Flexbox 布局", link: "/ReactNative/04-Flexbox布局" },
+            {
+              text: "05 - 文本输入与用户交互",
+              link: "/ReactNative/05-文本输入与用户交互",
+            },
+            { text: "06 - 列表与滚动", link: "/ReactNative/06-列表与滚动" },
+            { text: "07 - 导航入门", link: "/ReactNative/07-导航入门" },
+            {
+              text: "08 - 状态与生命周期",
+              link: "/ReactNative/08-状态与生命周期",
+            },
+          ],
+        },
+        {
+          text: "进阶篇",
+          items: [
+            {
+              text: "09 - 网络请求与数据",
+              link: "/ReactNative/09-网络请求与数据",
+            },
+            { text: "10 - 本地存储", link: "/ReactNative/10-本地存储" },
+            {
+              text: "11 - 平台适配与响应式",
+              link: "/ReactNative/11-平台适配与响应式",
+            },
+            {
+              text: "12 - 设备能力与 Expo 模块",
+              link: "/ReactNative/12-设备能力与Expo模块",
+            },
+            { text: "13 - 动画", link: "/ReactNative/13-动画" },
+            { text: "14 - 性能优化", link: "/ReactNative/14-性能优化" },
+            {
+              text: "15 - Expo 构建与配置",
+              link: "/ReactNative/15-Expo构建与配置",
+            },
+            { text: "16 - 测试", link: "/ReactNative/16-测试" },
+            { text: "17 - 发布与上架", link: "/ReactNative/17-发布与上架" },
+            {
+              text: "18 - 常用库与生态速览",
+              link: "/ReactNative/18-常用库与生态速览",
+            },
+          ],
+        },
+        {
+          text: "专题篇",
+          items: [
+            {
+              text: "19 - WebView 与 H5 通信",
+              link: "/ReactNative/19-WebView与H5通信",
+            },
+            {
+              text: "20 - JSBridge 通用协议案例集",
+              link: "/ReactNative/20-JSBridge通用协议案例集",
+            },
+            {
+              text: "21 - 异常监控与性能监控",
+              link: "/ReactNative/21-异常监控与性能监控",
+            },
+          ],
+        },
+      ],
+    },
+
+    // 搜索配置
+    search: {
+      provider: "local",
+      options: {
+        translations: {
+          button: {
+            buttonText: "搜索文档",
+            buttonAriaLabel: "搜索文档",
+          },
+          modal: {
+            noResultsText: "无法找到相关结果",
+            resetButtonTitle: "清除查询条件",
+            footer: {
+              selectText: "选择",
+              navigateText: "切换",
+              closeText: "关闭",
+            },
+          },
+        },
+      },
+    },
+
+    // 页脚
+    footer: {
+      message: "基于开源项目源码学习整理",
+      copyright: "© 2026 老王学习记录",
+    },
+
+    // 最后更新时间
+    lastUpdated: {
+      text: "最后更新于",
+    },
+
+    // 文档页脚导航
+    docFooter: {
+      prev: "上一页",
+      next: "下一页",
+    },
+
+    // 大纲标题
+    outlineTitle: "页面导航",
+    outline: [2, 3],
+
+    // 返回顶部
+    returnToTopLabel: "回到顶部",
+
+    // 菜单
+    sidebarMenuLabel: "菜单",
+
+    // 深色模式切换
+    darkModeSwitchLabel: "主题",
+    darkModeSwitchTitle: "切换到深色模式",
+    lightModeSwitchTitle: "切换到浅色模式",
+  },
+
+  // Markdown 配置
+  markdown: {
+    lineNumbers: true,
+  },
+
+  // 最后更新时间
+  lastUpdated: true,
+
+  // 清除 URL
+  cleanUrls: true,
+});

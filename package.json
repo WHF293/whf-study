@@ -1,0 +1,24 @@
+{
+  "name": "agent-study-note",
+  "version": "1.0.0",
+  "description": "pi / oh-my-pi / opencode 源码学习笔记站点",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "keywords": [
+    "pi",
+    "oh-my-pi",
+    "opencode",
+    "agent",
+    "源码学习",
+    "vitepress"
+  ],
+  "author": "wanghaofeng",
+  "license": "MIT",
+  "devDependencies": {
+    "vitepress": "^1.0.0"
+  }
+}
