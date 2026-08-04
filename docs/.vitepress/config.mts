@@ -7,13 +7,11 @@ export default defineConfig({
 
   // HTML head 标签
   head: [
-    ["link", { rel: "icon", href: "/pwa/icon-192.png" }],
-    ["link", { rel: "apple-touch-icon", href: "/pwa/icon-192.png" }],
     ["meta", { name: "theme-color", content: "#00BFFF" }],
   ],
 
   // 本地直接根路径访问，后续部署到子目录时再改
-  base: "/whf-study",
+  base: "/whf-study/",
 
   // 将各系列首页文件（README.md / 00-目录索引.md）重写为目录 index
   // 使 /series/ 形式的 URL 可直达系列首页，避免 404
