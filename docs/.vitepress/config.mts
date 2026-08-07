@@ -24,6 +24,8 @@ export default defineConfig({
     "python/00-目录索引.md": "python/index.md",
     "ReactNative/00-目录索引.md": "ReactNative/index.md",
     "agent-design-patterns/00-目录索引.md": "agent-design-patterns/index.md",
+    "nestjs/00-目录索引.md": "nestjs/index.md",
+    "KMP/00-目录索引.md": "KMP/index.md",
   },
 
   // 主题配置
@@ -55,6 +57,7 @@ export default defineConfig({
         items: [
           { text: "Next.js", link: "/nextjs/" },
           { text: "TanStack Start", link: "/tanstack-start/" },
+          { text: "NestJS", link: "/nestjs/" },
         ],
       },
       {
@@ -62,6 +65,7 @@ export default defineConfig({
         items: [
           { text: "Python", link: "/python/" },
           { text: "React Native", link: "/ReactNative/" },
+          { text: "KMP", link: "/KMP/" },
         ],
       },
     ],
@@ -554,6 +558,111 @@ export default defineConfig({
               text: "21 - 异常监控与性能监控",
               link: "/ReactNative/21-异常监控与性能监控",
             },
+            {
+              text: "22 - 小米大屏与小窗适配",
+              link: "/ReactNative/22-小米大屏与小窗适配",
+            },
+          ],
+        },
+      ],
+
+      "/nestjs/": [
+        {
+          text: "概览",
+          items: [{ text: "NestJS 学习笔记", link: "/nestjs/" }],
+        },
+        {
+          text: "基础篇",
+          items: [
+            { text: "01 - 简介与项目搭建", link: "/nestjs/01-NestJS简介与项目搭建" },
+            { text: "02 - 控制器与路由", link: "/nestjs/02-控制器与路由" },
+            { text: "03 - Provider 与依赖注入", link: "/nestjs/03-Provider与依赖注入" },
+            { text: "04 - 模块 Module", link: "/nestjs/04-模块Module" },
+          ],
+        },
+        {
+          text: "核心篇",
+          items: [
+            { text: "05 - 中间件 Middleware", link: "/nestjs/05-中间件Middleware" },
+            { text: "06 - 管道 Pipe", link: "/nestjs/06-管道Pipe" },
+            { text: "07 - 守卫 Guard", link: "/nestjs/07-守卫Guard" },
+            { text: "08 - 拦截器 Interceptor", link: "/nestjs/08-拦截器Interceptor" },
+            { text: "09 - 异常与异常过滤器", link: "/nestjs/09-异常与异常过滤器" },
+            { text: "10 - 自定义装饰器与元数据", link: "/nestjs/10-自定义装饰器与元数据" },
+            { text: "11 - DTO 与数据验证", link: "/nestjs/11-DTO与数据验证" },
+          ],
+        },
+        {
+          text: "进阶篇",
+          items: [
+            { text: "12 - 配置管理", link: "/nestjs/12-配置管理" },
+            { text: "13 - 数据库集成 Prisma", link: "/nestjs/13-数据库集成Prisma" },
+            { text: "14 - 日志系统", link: "/nestjs/14-日志系统" },
+            { text: "15 - 认证与授权", link: "/nestjs/15-认证与授权" },
+            { text: "16 - Swagger 文档", link: "/nestjs/16-Swagger文档" },
+            { text: "17 - 测试 Testing", link: "/nestjs/17-测试Testing" },
+            { text: "18 - 部署与生产实践", link: "/nestjs/18-部署与生产实践" },
+          ],
+        },
+        {
+          text: "高级篇",
+          items: [
+            { text: "19 - 定时任务与消息队列", link: "/nestjs/19-定时任务与消息队列" },
+            { text: "20 - 微服务 Microservices", link: "/nestjs/20-微服务Microservices" },
+            { text: "21 - WebSocket 实时通信", link: "/nestjs/21-WebSocket实时通信" },
+            { text: "22 - GraphQL 集成", link: "/nestjs/22-GraphQL集成" },
+          ],
+        },
+      ],
+
+      "/KMP/": [
+        {
+          text: "概览",
+          items: [{ text: "KMP 学习笔记", link: "/KMP/" }],
+        },
+        {
+          text: "入门篇",
+          items: [
+            { text: "01 - KMP 与 Compose 入门", link: "/KMP/01-KMP与Compose入门" },
+            { text: "02 - 环境搭建与第一个项目", link: "/KMP/02-环境搭建与第一个项目" },
+            { text: "03 - Kotlin 语法速览", link: "/KMP/03-Kotlin语法速览" },
+            { text: "04 - 项目结构与 Gradle 构建", link: "/KMP/04-项目结构与Gradle构建" },
+            { text: "05 - expect/actual 跨端机制", link: "/KMP/05-expect与actual跨端机制" },
+          ],
+        },
+        {
+          text: "UI 篇",
+          items: [
+            { text: "06 - Compose UI 基础", link: "/KMP/06-Compose-UI基础" },
+            { text: "07 - 布局与 Modifier", link: "/KMP/07-布局与Modifier" },
+            { text: "08 - 常用组件与用户交互", link: "/KMP/08-常用组件与用户交互" },
+            { text: "09 - 状态管理与重组机制", link: "/KMP/09-状态管理与重组机制" },
+            { text: "10 - 多平台导航", link: "/KMP/10-多平台导航" },
+          ],
+        },
+        {
+          text: "进阶篇",
+          items: [
+            { text: "11 - 协程与 Flow 异步编程", link: "/KMP/11-协程与Flow异步编程" },
+            { text: "12 - 网络请求 Ktor", link: "/KMP/12-网络请求Ktor" },
+            { text: "13 - 本地存储与序列化", link: "/KMP/13-本地存储与序列化" },
+            { text: "14 - 依赖注入 Koin", link: "/KMP/14-依赖注入Koin" },
+            { text: "15 - 平台特定代码与互操作", link: "/KMP/15-平台特定代码与互操作" },
+          ],
+        },
+        {
+          text: "高级篇",
+          items: [
+            { text: "16 - Compose 跨端 UI 进阶", link: "/KMP/16-Compose跨端UI进阶" },
+            { text: "17 - 性能优化", link: "/KMP/17-性能优化" },
+            { text: "18 - 测试", link: "/KMP/18-测试" },
+            { text: "19 - 发布与构建", link: "/KMP/19-发布与构建" },
+          ],
+        },
+        {
+          text: "附录",
+          items: [
+            { text: "附录 A：常用库与生态速览", link: "/KMP/A-常用库与生态速览" },
           ],
         },
       ],
