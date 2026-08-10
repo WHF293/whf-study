@@ -1,7 +1,5 @@
 # 附录 E - 命令行界面中的 AI Agent
 
-> 原文链接：[Appendix E - AI Agents on the CLI](https://adp.xindoo.xyz/chapters/Appendix%20E%20-%20AI%20Agents%20on%20the%20CLI/)
-
 ## 引言
 
 开发者的命令行界面，长期以来都是精确命令式指令的堡垒，如今正经历着深刻的变革。它正在从一个简单的 Shell 演变为由一类新型工具驱动的智能协作工作空间：AI 智能体命令行界面（CLI）。这些智能体不仅仅是执行命令；它们理解自然语言，维护整个代码库的上下文，并能执行复杂的多步骤任务，自动化开发生命周期的重要环节。

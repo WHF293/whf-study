@@ -7,7 +7,7 @@ export default defineConfig({
 
   // HTML head 标签
   head: [
-    ["meta", { name: "theme-color", content: "#00BFFF" }],
+    ["meta", { name: "theme-color", content: "#5e81ac" }],
   ],
 
   // 本地直接根路径访问，后续部署到子目录时再改
@@ -16,9 +16,9 @@ export default defineConfig({
   // 将各系列首页文件（README.md / 00-目录索引.md）重写为目录 index
   // 使 /series/ 形式的 URL 可直达系列首页，避免 404
   rewrites: {
-    "deepagents/README.md": "deepagents/index.md",
-    "langchainjs/README.md": "langchainjs/index.md",
-    "langgraph/README.md": "langgraph/index.md",
+    "deepagents/00-目录索引.md": "deepagents/index.md",
+    "langchainjs/00-目录索引.md": "langchainjs/index.md",
+    "langgraph/00-目录索引.md": "langgraph/index.md",
     "nextjs/README.md": "nextjs/index.md",
     "tanstack-start/README.md": "tanstack-start/index.md",
     "python/00-目录索引.md": "python/index.md",
@@ -26,6 +26,7 @@ export default defineConfig({
     "agent-design-patterns/00-目录索引.md": "agent-design-patterns/index.md",
     "nestjs/00-目录索引.md": "nestjs/index.md",
     "KMP/00-目录索引.md": "KMP/index.md",
+    "node-llm/00-目录索引.md": "node-llm/index.md",
   },
 
   // 主题配置
@@ -46,6 +47,7 @@ export default defineConfig({
       {
         text: "Agent 框架",
         items: [
+          { text: "node-llm", link: "/node-llm/" },
           { text: "LangChain.js", link: "/langchainjs/" },
           { text: "LangGraph", link: "/langgraph/" },
           { text: "DeepAgents", link: "/deepagents/" },
@@ -285,21 +287,41 @@ export default defineConfig({
           text: "正文",
           items: [
             {
-              text: "01 - 入门与核心概念",
-              link: "/deepagents/01-introduction",
+              text: "01 - 入门与 harness 心智模型",
+              link: "/deepagents/01-入门与harness心智模型",
             },
             {
-              text: "02 - 快速开始与中间件架构",
-              link: "/deepagents/02-quickstart-architecture",
+              text: "02 - Middleware 架构与扩展",
+              link: "/deepagents/02-Middleware架构与扩展",
+            },
+            { text: "03 - 路由与编排", link: "/deepagents/03-路由与编排" },
+            {
+              text: "04 - 文件系统与沙箱后端",
+              link: "/deepagents/04-文件系统与沙箱后端",
             },
             {
-              text: "03 - 规划与文件系统",
-              link: "/deepagents/03-planning-filesystem",
+              text: "05 - 规划与上下文管理",
+              link: "/deepagents/05-规划与上下文管理",
             },
-            { text: "04 - 子代理委派", link: "/deepagents/04-subagents" },
             {
-              text: "05 - 自定义扩展与实战",
-              link: "/deepagents/05-customize-deploy",
+              text: "06 - 子代理 Subagents",
+              link: "/deepagents/06-子代理Subagents",
+            },
+            {
+              text: "07 - Skills 技能系统",
+              link: "/deepagents/07-Skills技能系统",
+            },
+            {
+              text: "08 - 记忆与人机协作",
+              link: "/deepagents/08-记忆与人机协作",
+            },
+            {
+              text: "09 - 工具 MCP 与生产部署",
+              link: "/deepagents/09-工具MCP与生产部署",
+            },
+            {
+              text: "10 - 对比 Claude 与 Spring AI Alibaba",
+              link: "/deepagents/10-对比Claude与SpringAIAlibaba",
             },
           ],
         },
@@ -314,18 +336,20 @@ export default defineConfig({
           text: "正文",
           items: [
             {
-              text: "01 - 入门与核心概念",
-              link: "/langchainjs/01-introduction",
+              text: "01 - 入门与 LCEL 心智模型",
+              link: "/langchainjs/01-入门与LCEL心智模型",
             },
-            { text: "02 - 核心组件", link: "/langchainjs/02-core-components" },
+            { text: "02 - 核心组件", link: "/langchainjs/02-核心组件" },
+            { text: "03 - LCEL 进阶", link: "/langchainjs/03-LCEL进阶" },
+            { text: "04 - 工具与 Agent", link: "/langchainjs/04-工具与Agent" },
             {
-              text: "03 - LCEL 链式调用与结构化输出",
-              link: "/langchainjs/03-lcel-chains",
+              text: "05 - LangGraph 图编排",
+              link: "/langchainjs/05-LangGraph图编排",
             },
-            { text: "04 - 工具与智能体", link: "/langchainjs/04-tools-agents" },
+            { text: "06 - RAG 检索增强", link: "/langchainjs/06-RAG检索增强" },
             {
-              text: "05 - RAG 检索增强与记忆",
-              link: "/langchainjs/05-rag-memory",
+              text: "07 - 记忆与持久化",
+              link: "/langchainjs/07-记忆与持久化",
             },
           ],
         },
@@ -339,20 +363,68 @@ export default defineConfig({
         {
           text: "正文",
           items: [
-            { text: "01 - 入门与核心概念", link: "/langgraph/01-introduction" },
             {
-              text: "02 - 状态与 Reducer",
-              link: "/langgraph/02-state-and-reducers",
+              text: "01 - 入门与核心概念",
+              link: "/langgraph/01-入门与核心概念",
             },
+            { text: "02 - 状态与 Reducer", link: "/langgraph/02-状态与Reducer" },
             {
               text: "03 - 节点、边与条件路由",
-              link: "/langgraph/03-nodes-edges-routing",
+              link: "/langgraph/03-节点边与条件路由",
             },
-            { text: "04 - Agent 与工具", link: "/langgraph/04-agent-tools" },
-            { text: "05 - 持久化与记忆", link: "/langgraph/05-persistence" },
-            { text: "06 - 人机协作", link: "/langgraph/06-human-in-the-loop" },
-            { text: "07 - 流式输出", link: "/langgraph/07-streaming" },
-            { text: "08 - 多 Agent 编排", link: "/langgraph/08-multi-agent" },
+            { text: "04 - Agent 与工具", link: "/langgraph/04-Agent与工具" },
+            { text: "05 - 持久化与记忆", link: "/langgraph/05-持久化与记忆" },
+            { text: "06 - 人机协作", link: "/langgraph/06-人机协作" },
+            { text: "07 - 流式输出", link: "/langgraph/07-流式输出" },
+            { text: "08 - 多 Agent 编排", link: "/langgraph/08-多Agent编排" },
+          ],
+        },
+      ],
+
+      "/node-llm/": [
+        {
+          text: "概览",
+          items: [{ text: "node-llm 学习笔记", link: "/node-llm/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 最小请求与响应解析",
+              link: "/node-llm/01-最小请求与响应解析",
+            },
+            {
+              text: "02 - 系统提示词与消息角色",
+              link: "/node-llm/02-系统提示词与消息角色",
+            },
+            {
+              text: "03 - 多轮对话与历史维护",
+              link: "/node-llm/03-多轮对话与历史维护",
+            },
+            {
+              text: "04 - 工具调用与 Agent 循环",
+              link: "/node-llm/04-工具调用与Agent循环",
+            },
+            {
+              text: "05 - 向量数据库与语义检索",
+              link: "/node-llm/05-向量数据库与语义检索",
+            },
+            {
+              text: "06 - 长期记忆与 RAG",
+              link: "/node-llm/06-长期记忆与RAG",
+            },
+            {
+              text: "07 - 整合最小可用案例",
+              link: "/node-llm/07-整合最小可用案例",
+            },
+            {
+              text: "08 - 封装为简易版 SDK",
+              link: "/node-llm/08-封装为简易版SDK",
+            },
+            {
+              text: "09 - 流式输出与 SSE 解析",
+              link: "/node-llm/09-流式输出与SSE解析",
+            },
           ],
         },
       ],
@@ -562,6 +634,10 @@ export default defineConfig({
               text: "22 - 小米大屏与小窗适配",
               link: "/ReactNative/22-小米大屏与小窗适配",
             },
+            {
+              text: "23 - 应用级事件总线与跨页面通信",
+              link: "/ReactNative/23-应用级事件总线与跨页面通信",
+            },
           ],
         },
       ],
@@ -733,4 +809,7 @@ export default defineConfig({
 
   // 清除 URL
   cleanUrls: true,
+
+  // 忽略 localhost 死链（文档中的本地示例地址不参与校验）
+  ignoreDeadLinks: "localhostLinks",
 });

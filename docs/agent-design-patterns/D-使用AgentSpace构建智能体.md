@@ -1,7 +1,5 @@
 # 附录 D - 使用 AgentSpace 构建智能体
 
-> 原文链接：[Appendix D - Building an Agent with AgentSpace (on-line only)](https://adp.xindoo.xyz/chapters/Appendix%20D%20-%20Building%20an%20Agent%20with%20AgentSpace%20(on-line%20only)/)
-
 ## 概述
 
 AgentSpace 是一个旨在通过将人工智能融入日常工作流程来推动"智能体驱动型企业"发展的平台。其核心能力在于为组织的整个数字资产（包括文档、电子邮件和数据库）提供统一的搜索功能。该系统利用先进的 AI 模型（如 Google 的 Gemini）来理解并整合来自这些多样化来源的信息。
