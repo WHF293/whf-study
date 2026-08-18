@@ -25,6 +25,7 @@ export default defineConfig({
     "nestjs/00-目录索引.md": "nestjs/index.md",
     "KMP/00-目录索引.md": "KMP/index.md",
     "node-llm/00-目录索引.md": "node-llm/index.md",
+    "fastapi/00-目录索引.md": "fastapi/index.md",
   },
 
   // 主题配置
@@ -58,6 +59,7 @@ export default defineConfig({
           { text: "Next.js", link: "/nextjs/" },
           { text: "TanStack Start", link: "/tanstack-start/" },
           { text: "NestJS", link: "/nestjs/" },
+          { text: "FastAPI", link: "/fastapi/" },
         ],
       },
       {
@@ -718,6 +720,99 @@ export default defineConfig({
               link: "/nestjs/21-WebSocket实时通信",
             },
             { text: "22 - GraphQL 集成", link: "/nestjs/22-GraphQL集成" },
+          ],
+        },
+      ],
+
+      "/fastapi/": [
+        {
+          text: "概览",
+          items: [{ text: "FastAPI 学习笔记", link: "/fastapi/" }],
+        },
+        {
+          text: "基础篇",
+          items: [
+            { text: "01 - 初见 FastAPI", link: "/fastapi/01-初见FastAPI" },
+            {
+              text: "02 - 路由与路径操作",
+              link: "/fastapi/02-路由与路径操作",
+            },
+            {
+              text: "03 - 路径参数、查询参数与类型标注",
+              link: "/fastapi/03-路径参数查询参数与类型标注",
+            },
+            {
+              text: "04 - Pydantic 数据校验",
+              link: "/fastapi/04-Pydantic数据校验",
+            },
+            {
+              text: "05 - 请求体与嵌套模型",
+              link: "/fastapi/05-请求体与嵌套模型",
+            },
+            {
+              text: "06 - 响应模型与序列化",
+              link: "/fastapi/06-响应模型与序列化",
+            },
+          ],
+        },
+        {
+          text: "核心篇",
+          items: [
+            {
+              text: "07 - 依赖注入 Depends",
+              link: "/fastapi/07-依赖注入Depends",
+            },
+            {
+              text: "08 - 中间件与请求生命周期",
+              link: "/fastapi/08-中间件与请求生命周期",
+            },
+            {
+              text: "09 - 异常处理与统一错误格式",
+              link: "/fastapi/09-异常处理与统一错误格式",
+            },
+          ],
+        },
+        {
+          text: "进阶篇",
+          items: [
+            {
+              text: "10 - 数据库集成 SQLAlchemy",
+              link: "/fastapi/10-数据库集成SQLAlchemy",
+            },
+            {
+              text: "11 - 认证与鉴权 OAuth2 与 JWT",
+              link: "/fastapi/11-认证与鉴权OAuth2与JWT",
+            },
+            {
+              text: "12 - 模块化项目结构",
+              link: "/fastapi/12-模块化项目结构",
+            },
+            { text: "13 - 异步与并发", link: "/fastapi/13-异步与并发" },
+            {
+              text: "14 - 后台任务与定时任务",
+              link: "/fastapi/14-后台任务与定时任务",
+            },
+          ],
+        },
+        {
+          text: "实战篇",
+          items: [
+            {
+              text: "15 - 测试 TestClient 与 pytest",
+              link: "/fastapi/15-测试TestClient与pytest",
+            },
+            {
+              text: "16 - 流式响应与 WebSocket",
+              link: "/fastapi/16-流式响应与WebSocket",
+            },
+            {
+              text: "17 - 自动文档与 OpenAPI",
+              link: "/fastapi/17-自动文档与OpenAPI",
+            },
+            {
+              text: "18 - 部署生产实践与迁移指南",
+              link: "/fastapi/18-部署生产实践与迁移指南",
+            },
           ],
         },
       ],
