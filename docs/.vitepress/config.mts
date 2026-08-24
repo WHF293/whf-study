@@ -26,6 +26,7 @@ export default defineConfig({
     "KMP/00-目录索引.md": "KMP/index.md",
     "node-llm/00-目录索引.md": "node-llm/index.md",
     "fastapi/00-目录索引.md": "fastapi/index.md",
+    "AI-base/00-目录索引.md": "AI-base/index.md",
   },
 
   // 主题配置
@@ -44,9 +45,16 @@ export default defineConfig({
         ],
       },
       {
-        text: "Agent 框架",
+        text: "AI 相关知识",
         items: [
+          { text: "AI 是怎么回事", link: "/what-is-ai/" },
+          { text: "AI 基础与工具实战", link: "/AI-base/" },
           { text: "智能体设计模式", link: "/agent-design-patterns/" },
+        ],
+      },
+      {
+        text: "Agent 开发",
+        items: [
           { text: "node-llm", link: "/node-llm/" },
           { text: "LangChain.js", link: "/langchainjs/" },
           { text: "LangGraph", link: "/langgraph/" },
@@ -812,6 +820,158 @@ export default defineConfig({
             {
               text: "18 - 部署生产实践与迁移指南",
               link: "/fastapi/18-部署生产实践与迁移指南",
+            },
+          ],
+        },
+      ],
+
+      "/AI-base/": [
+        {
+          text: "概览",
+          items: [{ text: "AI 基础与工具实战", link: "/AI-base/" }],
+        },
+        {
+          text: "第一章：AI 基础认知",
+          items: [
+            { text: "01 - LLM 是什么", link: "/AI-base/01-LLM是什么" },
+            { text: "02 - Token 详解", link: "/AI-base/02-Token详解" },
+            { text: "03 - Context 上下文", link: "/AI-base/03-Context上下文" },
+            { text: "04 - Prompt 详解", link: "/AI-base/04-Prompt详解" },
+            {
+              text: "05 - Tool 与 Function Calling",
+              link: "/AI-base/05-Tool与FunctionCalling",
+            },
+            { text: "06 - Agent 的本质", link: "/AI-base/06-Agent的本质" },
+          ],
+        },
+        {
+          text: "第二章：Function Calling 实战",
+          items: [
+            {
+              text: "07 - 定义与执行",
+              link: "/AI-base/07-实战FunctionCalling-定义与执行",
+            },
+            {
+              text: "08 - 多轮循环",
+              link: "/AI-base/08-实战FunctionCalling-多轮循环",
+            },
+            {
+              text: "09 - 错误处理与并行",
+              link: "/AI-base/09-实战FunctionCalling-错误处理与并行",
+            },
+          ],
+        },
+        {
+          text: "第三章：MCP 实战",
+          items: [
+            { text: "10 - MCP 协议全景", link: "/AI-base/10-MCP协议全景" },
+            { text: "11 - 数据获取工具", link: "/AI-base/11-实战MCP-数据获取" },
+            {
+              text: "12 - 系统命令执行工具",
+              link: "/AI-base/12-实战MCP-系统命令执行",
+            },
+            { text: "13 - 网络搜索工具", link: "/AI-base/13-实战MCP-网络搜索" },
+            { text: "14 - 集成与调试", link: "/AI-base/14-实战MCP-集成与调试" },
+          ],
+        },
+        {
+          text: "第四章：Skill 实战",
+          items: [
+            { text: "15 - Skill 全景", link: "/AI-base/15-Skill全景" },
+            { text: "16 - Skill 三要素", link: "/AI-base/16-Skill三要素" },
+            { text: "17 - 完整案例", link: "/AI-base/17-实战Skill-完整案例" },
+          ],
+        },
+        {
+          text: "第五章：关系与综合",
+          items: [
+            { text: "18 - 三者关系与选型", link: "/AI-base/18-三者关系与选型" },
+            { text: "19 - 综合实战", link: "/AI-base/19-综合实战" },
+          ],
+        },
+      ],
+
+      "/what-is-ai/": [
+        {
+          text: "概览",
+          items: [{ text: "AI是怎么回事", link: "/what-is-ai/" }],
+        },
+        {
+          text: "第一章：拆开黑箱",
+          items: [
+            {
+              text: "01 - AI到底聪明在哪",
+              link: "/what-is-ai/01_AI到底聪明在哪-从手机人脸识别说起",
+            },
+            {
+              text: "02 - AI怎么读懂文字",
+              link: "/what-is-ai/02_AI怎么读懂文字-国王减去男人等于什么",
+            },
+            {
+              text: "03 - AI是怎么突然变厉害的",
+              link: "/what-is-ai/03_AI是怎么突然变厉害的-2012所有人以为他们作弊了",
+            },
+            {
+              text: "04 - 神经网络到底是什么",
+              link: "/what-is-ai/04_神经网络到底是什么-6000万个旋钮的真相",
+            },
+            {
+              text: "05 - AI是怎么学会的",
+              link: "/what-is-ai/05_AI是怎么学会的-从做错一道题说起",
+            },
+            {
+              text: "06 - ChatGPT为什么能对话",
+              link: "/what-is-ai/06_ChatGPT为什么能对话-一篇引用17万次的论文",
+            },
+            {
+              text: "07 - AI为什么会撒谎",
+              link: "/what-is-ai/07_AI为什么会撒谎-一个律师被ChatGPT骗了",
+            },
+            {
+              text: "08 - ChatGPT回答你的三秒钟里发生了什么",
+              link: "/what-is-ai/08_ChatGPT回答你的三秒钟里发生了什么",
+            },
+          ],
+        },
+        {
+          text: "第二章：AI能做什么，不能做什么",
+          items: [
+            {
+              text: "09 - AI到底有多聪明",
+              link: "/what-is-ai/09_AI到底有多聪明-一份让AI研究者也困惑的成绩单",
+            },
+            {
+              text: "10 - AI能创造吗",
+              link: "/what-is-ai/10_AI能创造吗-从一团噪声到一幅画",
+            },
+            {
+              text: "11 - 为什么AI能赢世界冠军却开不好车",
+              link: "/what-is-ai/11_为什么AI能赢世界冠军却开不好车",
+            },
+            {
+              text: "12 - 这个框架会过时吗",
+              link: "/what-is-ai/12_这个框架会过时吗-AI的天花板和你的判断力",
+            },
+          ],
+        },
+        {
+          text: "第三章：和AI一起工作",
+          items: [
+            {
+              text: "13 - 怎么让AI听懂你的话",
+              link: "/what-is-ai/13_怎么让AI听懂你的话-同一个AI为什么他用得比你好10倍",
+            },
+            {
+              text: "14 - 怎么跟AI协作不翻车",
+              link: "/what-is-ai/14_怎么跟AI协作不翻车-AI说的话你该信几分",
+            },
+            {
+              text: "15 - AI写代码有多厉害",
+              link: "/what-is-ai/15_AI写代码有多厉害-快了55％但错多了75％",
+            },
+            {
+              text: "16 - AI会取代我们吗",
+              link: "/what-is-ai/16_AI会取代我们吗-它不懂孤独是什么意思",
             },
           ],
         },
