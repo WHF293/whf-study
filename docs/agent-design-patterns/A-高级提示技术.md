@@ -1,5 +1,9 @@
 # 附录 A：高级提示技术
 
+::: info
+本系列所有文章来自：[agent design patterns](https://adp.xindoo.xyz/)，本文原文：[Appendix A: Advanced Prompting Techniques](https://adp.xindoo.xyz/chapters/Appendix%20A_%20Advanced%20Prompting%20Techniques/)
+:::
+
 ## 提示技术简介
 
 提示技术是与语言模型交互的核心方式，指通过精心设计输入来引导模型生成期望输出的过程。这包括构建请求结构、提供相关上下文、指定输出格式以及展示预期的响应模式。设计精良的提示能够充分发挥语言模型的潜力，产生准确、相关且富有创造性的响应。反之，设计不当的提示则可能导致模糊、不相关甚至错误的输出。

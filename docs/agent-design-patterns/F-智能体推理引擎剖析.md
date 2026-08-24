@@ -1,5 +1,9 @@
 # 附录 F - 深入探究：智能体推理引擎的内部机制
 
+::: info
+本系列所有文章来自：[agent design patterns](https://adp.xindoo.xyz/)，本文原文：[Appendix F: Under the Hood - An Inside Look at the Agents' Reasoning Engines](https://adp.xindoo.xyz/chapters/Appendix%20F%20%20-%20Under%20the%20Hood_%20An%20Inside%20Look%20at%20the%20Agents'%20Reasoning%20Engines/)
+:::
+
 智能体的出现标志着人工智能领域的重大转折。这些系统专门用于规划、制定策略和执行复杂任务，而每个智能体的认知核心都是一个大语言模型（LLM）。这个 LLM 不仅仅是一个复杂的文本生成器；它充当着基础推理引擎的角色，是赋予智能体决策能力、制定计划并与环境交互能力的中央「心智」。
 
 因此，理解这些模型的内部推理机制已不再是学术研究——而是开发下一代稳健、可靠且高效的智能体的关键必要条件。在本节中，我们通过向当今几个领先模型（Gemini、ChatGPT、Grok、Kimi、Claude 和 DeepSeek）提出一个根本性问题来直接探究这些核心引擎。通过引导这些 LLM 阐述它们自己的逐步推理过程，我们旨在揭示将推动未来智能体系统能力与局限性的基础逻辑。

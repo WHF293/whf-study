@@ -1,5 +1,9 @@
 # 附录 C - Agentic 框架快速概览
 
+::: info
+本系列所有文章来自：[agent design patterns](https://adp.xindoo.xyz/)，本文原文：[Appendix C: Quick overview of Agentic Frameworks](https://adp.xindoo.xyz/chapters/Appendix%20C%20-%20Quick%20overview%20of%20Agentic%20Frameworks/)
+:::
+
 LangChain 是一个用于开发由大语言模型（LLM）驱动的应用程序的框架。其核心优势在于 LangChain 表达式语言（LCEL），它允许您使用管道操作符将组件连接成链。这种设计形成了清晰的线性序列，每一步的输出自动成为下一步的输入。该框架专为有向无环图（DAG）工作流构建，意味着处理流程单向流动且无循环。
 
 适用场景：

@@ -1,5 +1,9 @@
 # 第 10 章：模型上下文协议 (MCP)
 
+::: info
+本系列所有文章来自：[agent design patterns](https://adp.xindoo.xyz/)，本文原文：[Chapter 10: Model Context Protocol (MCP)](https://adp.xindoo.xyz/chapters/Chapter%2010_%20Model%20Context%20Protocol%20(MCP)/)
+:::
+
 要使 LLM 作为智能体运作，其能力必须超越多模态生成。与外部环境交互不可或缺，包括访问实时数据、使用外部软件以及执行特定操作任务。模型上下文协议（Model Context Protocol，简称 MCP）通过提供标准化接口使 LLM 能与外部资源交互，是实现一致性和可预测性集成的关键机制。
 
 ## MCP 速览
