@@ -28,6 +28,7 @@ export default defineConfig({
     "fastapi/00-目录索引.md": "fastapi/index.md",
     "AI-base/00-目录索引.md": "AI-base/index.md",
     "server-base/00-目录索引.md": "server-base/index.md",
+    "ai-plugin/00-目录索引.md": "ai-plugin/index.md",
   },
 
   // 主题配置
@@ -46,20 +47,31 @@ export default defineConfig({
         ],
       },
       {
-        text: "AI 相关知识",
+        text: "AI 相关",
         items: [
-          { text: "AI 是怎么回事", link: "/what-is-ai/" },
-          { text: "AI 基础与工具实战", link: "/AI-base/" },
-          { text: "智能体设计模式", link: "/agent-design-patterns/" },
-        ],
-      },
-      {
-        text: "Agent 开发",
-        items: [
-          { text: "node-llm", link: "/node-llm/" },
-          { text: "LangChain.js", link: "/langchainjs/" },
-          { text: "LangGraph", link: "/langgraph/" },
-          { text: "DeepAgents", link: "/deepagents/" },
+          {
+            text: "知识科普",
+            items: [
+              { text: "AI 是怎么回事", link: "/what-is-ai/" },
+              { text: "AI 基础与工具实战", link: "/AI-base/" },
+            ],
+          },
+          {
+            text: "设计模式",
+            items: [
+              { text: "智能体设计模式", link: "/agent-design-patterns/" },
+            ],
+          },
+          {
+            text: "开发实战",
+            items: [
+              { text: "node-llm", link: "/node-llm/" },
+              { text: "LangChain.js", link: "/langchainjs/" },
+              { text: "LangGraph", link: "/langgraph/" },
+              { text: "DeepAgents", link: "/deepagents/" },
+              { text: "AI Plugin", link: "/ai-plugin/" },
+            ],
+          },
         ],
       },
       {
@@ -1003,6 +1015,94 @@ export default defineConfig({
             {
               text: "16 - AI会取代我们吗",
               link: "/what-is-ai/16_AI会取代我们吗-它不懂孤独是什么意思",
+            },
+          ],
+        },
+      ],
+
+      "/ai-plugin/": [
+        {
+          text: "概览",
+          items: [{ text: "AI Plugin 学习笔记", link: "/ai-plugin/" }],
+        },
+        {
+          text: "基础篇",
+          items: [
+            {
+              text: "01 - Plugin 概念与生态地图",
+              link: "/ai-plugin/01-Plugin概念与生态地图",
+            },
+            {
+              text: "02 - 多平台总览与文件布局",
+              link: "/ai-plugin/02-多平台总览与文件布局",
+            },
+            {
+              text: "03 - 最小可运行 Claude Plugin",
+              link: "/ai-plugin/03-最小可运行ClaudePlugin",
+            },
+          ],
+        },
+        {
+          text: "核心机制篇",
+          items: [
+            {
+              text: "04 - SKILL.md 系统：按需加载指令",
+              link: "/ai-plugin/04-SKILLmd系统按需加载指令",
+            },
+            {
+              text: "05 - Hooks 体系：会话生命周期注入",
+              link: "/ai-plugin/05-Hooks体系会话生命周期注入",
+            },
+            {
+              text: "06 - 跨平台 adapter",
+              link: "/ai-plugin/06-跨平台adapter",
+            },
+          ],
+        },
+        {
+          text: "动手篇",
+          items: [
+            {
+              text: "07 - 编写你的第一个 skill",
+              link: "/ai-plugin/07-编写你的第一个skill",
+            },
+            {
+              text: "08 - 编写你的第一个 hook",
+              link: "/ai-plugin/08-编写你的第一个hook",
+            },
+          ],
+        },
+        {
+          text: "平台适配篇",
+          items: [
+            {
+              text: "09 - Codex Plugin 适配",
+              link: "/ai-plugin/09-CodexPlugin适配",
+            },
+            {
+              text: "10 - Cursor / OpenCode / Gemini 适配",
+              link: "/ai-plugin/10-其它平台适配",
+            },
+            {
+              text: "11 - Marketplace 与分发",
+              link: "/ai-plugin/11-Marketplace与分发",
+            },
+          ],
+        },
+        {
+          text: "实战与发布篇",
+          items: [
+            {
+              text: "12 - 端到端实战：代码评审 plugin",
+              link: "/ai-plugin/12-端到端实战代码评审plugin",
+            },
+            {
+              text: "13 - 调试、测试与发布",
+              link: "/ai-plugin/13-调试测试与发布",
+            },
+            {
+              text: "14 - 常见陷阱速查",
+              link: "/ai-plugin/14-常见陷阱速查",
             },
           ],
         },

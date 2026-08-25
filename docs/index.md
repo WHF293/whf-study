@@ -34,6 +34,14 @@ features:
     title: DeepAgents
     details: deepagentsjs 笔记，规划、文件系统、子代理委派、自动摘要的通用高级 agent 架构
     link: /deepagents/
+  - icon: 🧩
+    title: AI Plugin
+    details: 以 obra/superpowers 为案例，从 0 到 1 搭建兼容 Claude Code / Codex / Cursor 等多平台的 AI 插件
+    link: /ai-plugin/
+  - icon: 🖥️
+    title: server-base
+    details: 面向前端开发者的服务端基础笔记，微服务、分布式、Nginx、Redis、Kafka、MQ 到部署与 HTTP 演进
+    link: /server-base/
   - icon: 📚
     title: 智能体设计模式
     details: 《Agentic Design Patterns》全书笔记，核心模式、认知机制、容错扩展、高级架构与附录
