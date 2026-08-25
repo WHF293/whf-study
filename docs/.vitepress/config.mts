@@ -27,6 +27,7 @@ export default defineConfig({
     "node-llm/00-目录索引.md": "node-llm/index.md",
     "fastapi/00-目录索引.md": "fastapi/index.md",
     "AI-base/00-目录索引.md": "AI-base/index.md",
+    "server-base/00-目录索引.md": "server-base/index.md",
   },
 
   // 主题配置
@@ -69,6 +70,10 @@ export default defineConfig({
           { text: "NestJS", link: "/nestjs/" },
           { text: "FastAPI", link: "/fastapi/" },
         ],
+      },
+      {
+        text: "服务端基础",
+        items: [{ text: "server-base", link: "/server-base/" }],
       },
       {
         text: "语言 & 客户端",
@@ -359,6 +364,19 @@ export default defineConfig({
               text: "07 - 记忆与持久化",
               link: "/langchainjs/07-记忆与持久化",
             },
+            {
+              text: "08 - MCP 协议与注册原理",
+              link: "/langchainjs/08-MCP协议与注册原理",
+            },
+            {
+              text: "09 - Skills 渐进式披露原理",
+              link: "/langchainjs/09-Skills渐进式披露原理",
+            },
+            {
+              text: "10 - RAG 进阶与优化",
+              link: "/langchainjs/10-RAG进阶与优化",
+            },
+            { text: "11 - 问题解答", link: "/langchainjs/11-问题解答" },
           ],
         },
       ],
@@ -388,6 +406,19 @@ export default defineConfig({
             { text: "06 - 人机协作", link: "/langgraph/06-人机协作" },
             { text: "07 - 流式输出", link: "/langgraph/07-流式输出" },
             { text: "08 - 多 Agent 编排", link: "/langgraph/08-多Agent编排" },
+            {
+              text: "09 - 复杂状态管理",
+              link: "/langgraph/09-复杂状态管理",
+            },
+            {
+              text: "10 - 复杂路由设计",
+              link: "/langgraph/10-复杂路由设计",
+            },
+            {
+              text: "11 - 人机协作深度",
+              link: "/langgraph/11-人机协作深度",
+            },
+            { text: "12 - 上下文管理", link: "/langgraph/12-上下文管理" },
           ],
         },
       ],
@@ -972,6 +1003,49 @@ export default defineConfig({
             {
               text: "16 - AI会取代我们吗",
               link: "/what-is-ai/16_AI会取代我们吗-它不懂孤独是什么意思",
+            },
+          ],
+        },
+      ],
+
+      "/server-base/": [
+        {
+          text: "概览",
+          items: [{ text: "server-base 学习笔记", link: "/server-base/" }],
+        },
+        {
+          text: "基础篇",
+          items: [
+            { text: "01 - 微服务", link: "/server-base/01-微服务" },
+            { text: "02 - 分布式", link: "/server-base/02-分布式" },
+            { text: "03 - Nginx", link: "/server-base/03-Nginx" },
+            { text: "04 - Redis", link: "/server-base/04-Redis" },
+            { text: "05 - Kafka", link: "/server-base/05-Kafka" },
+            { text: "06 - 消息队列 MQ", link: "/server-base/06-消息队列MQ" },
+            { text: "07 - 集群", link: "/server-base/07-集群" },
+            {
+              text: "08 - 前端 dist 部署",
+              link: "/server-base/08-前端dist部署",
+            },
+          ],
+        },
+        {
+          text: "补充篇",
+          items: [
+            { text: "09 - 定时任务", link: "/server-base/09-定时任务" },
+            { text: "10 - WebSocket", link: "/server-base/10-WebSocket" },
+            {
+              text: "11 - HTTP 协议演进",
+              link: "/server-base/11-HTTP协议演进",
+            },
+          ],
+        },
+        {
+          text: "附录",
+          items: [
+            {
+              text: "12 - 待学清单（Roadmap）",
+              link: "/server-base/12-待学清单",
             },
           ],
         },
