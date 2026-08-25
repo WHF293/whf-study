@@ -2,9 +2,9 @@
 layout: home
 
 hero:
-  name: 老王学习记录
-  text: 源码与框架学习笔记
-  tagline: pi / opencode 源码 + LangChain / Next.js 等框架系统化学习文档
+  name: 老王学习笔记  
+  text: whf
+  tagline: 记录老王日常无聊的学习过程
   actions:
     - theme: brand
       text: 开始阅读

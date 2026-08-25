@@ -69,30 +69,42 @@ export default defineConfig({
               { text: "LangChain.js", link: "/langchainjs/" },
               { text: "LangGraph", link: "/langgraph/" },
               { text: "DeepAgents", link: "/deepagents/" },
-              { text: "AI Plugin", link: "/ai-plugin/" },
+              { text: "AI Plugin 开发", link: "/ai-plugin/" },
             ],
           },
         ],
       },
       {
-        text: "全栈框架",
+        text: "框架学习",
         items: [
-          { text: "Next.js", link: "/nextjs/" },
-          { text: "TanStack Start", link: "/tanstack-start/" },
-          { text: "NestJS", link: "/nestjs/" },
-          { text: "FastAPI", link: "/fastapi/" },
+          {
+            text: "SSR 框架",
+            items: [
+              { text: "Next.js", link: "/nextjs/" },
+              { text: "TanStack Start", link: "/tanstack-start/" },
+            ],
+          },
+          {
+            text: "服务端框架",
+            items: [
+              { text: "NestJS", link: "/nestjs/" },
+              { text: "FastAPI", link: "/fastapi/" },
+            ],
+          },
+          {
+            text: "跨端框架",
+            items: [
+              { text: "React Native", link: "/ReactNative/" },
+              { text: "KMP", link: "/KMP/" },
+            ],
+          },
         ],
       },
       {
-        text: "服务端基础",
-        items: [{ text: "server-base", link: "/server-base/" }],
-      },
-      {
-        text: "语言 & 客户端",
+        text: "基础知识",
         items: [
           { text: "Python", link: "/python/" },
-          { text: "React Native", link: "/ReactNative/" },
-          { text: "KMP", link: "/KMP/" },
+          { text: "server-base", link: "/server-base/" },
         ],
       },
     ],
@@ -1292,6 +1304,17 @@ export default defineConfig({
   // Markdown 配置
   markdown: {
     lineNumbers: true,
+
+    // shiki 未内置这些语言，映射到相近语言以消除 "not loaded" 警告
+    // 注意：目标必须是真实语言，不能是 txt 等特殊语言（别名无法注册）
+    languageAlias: {
+      dot: "ini", // graphviz 语法，shiki 无对应语言
+      conf: "ini",
+      gitignore: "ini",
+      proguard: "properties",
+      haproxy: "nginx",
+      apacheconf: "apache",
+    },
   },
 
   // 最后更新时间
