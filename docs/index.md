@@ -14,6 +14,10 @@ hero:
       link: /agent-design-patterns/
 
 features:
+  - icon: 🗺️
+    title: AI 学习路线
+    details: 从科普筑基到 agent harness 的全链路路线图，串联 what-is-ai / AI-base / node-llm / LangChain / LangGraph / DeepAgents / 设计模式 / Plugin 八大阶段
+    link: /ai-roadmap/
   - icon: 🤖
     title: Pi 源码学习
     details: 开源 agent harness「pi」源码笔记，涵盖 pi-ai、pi-agent-core、pi-coding-agent、pi-tui 等核心包

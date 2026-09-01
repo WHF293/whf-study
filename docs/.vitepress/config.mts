@@ -49,6 +49,7 @@ export default defineConfig({
       {
         text: "AI 相关",
         items: [
+          { text: "学习路线", link: "/ai-roadmap/" },
           {
             text: "知识科普",
             items: [
@@ -111,6 +112,23 @@ export default defineConfig({
 
     // 侧边栏
     sidebar: {
+      "/ai-roadmap/": [
+        {
+          text: "AI 学习路线",
+          items: [
+            { text: "总路线图", link: "/ai-roadmap/" },
+            { text: "阶段 0：科普筑基", link: "/what-is-ai/" },
+            { text: "阶段 1-2：概念与实战", link: "/AI-base/" },
+            { text: "阶段 3：裸调原理", link: "/node-llm/" },
+            { text: "阶段 4：框架工程化", link: "/langchainjs/" },
+            { text: "阶段 5：图编排", link: "/langgraph/" },
+            { text: "阶段 6：harness 成品", link: "/deepagents/" },
+            { text: "阶段 7：模式沉淀", link: "/agent-design-patterns/" },
+            { text: "阶段 8：生态扩展", link: "/ai-plugin/" },
+          ],
+        },
+      ],
+
       "/pi/": [
         {
           text: "概览",
@@ -359,6 +377,10 @@ export default defineConfig({
             {
               text: "10 - 对比 Claude 与 Spring AI Alibaba",
               link: "/deepagents/10-对比Claude与SpringAIAlibaba",
+            },
+            {
+              text: "11 - Middleware 实现原理（进阶）",
+              link: "/deepagents/11-Middleware实现原理",
             },
           ],
         },
