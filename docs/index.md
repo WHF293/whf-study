@@ -2,22 +2,18 @@
 layout: home
 
 hero:
-  name: 老王学习笔记  
-  text: whf
+  name: AI 学习笔记  
+  text: 霞露小子-whf
   tagline: 记录老王日常无聊的学习过程
   actions:
     - theme: brand
       text: 开始阅读
       link: /pi/
     - theme: alt
-      text: 智能体设计模式
-      link: /agent-design-patterns/
+      text: AI 学习路线推荐
+      link: /ai-roadmap/
 
-features:
-  - icon: 🗺️
-    title: AI 学习路线
-    details: 从科普筑基到 agent harness 的全链路路线图，串联 what-is-ai / AI-base / node-llm / LangChain / LangGraph / DeepAgents / 设计模式 / Plugin 八大阶段
-    link: /ai-roadmap/
+features: 
   - icon: 🤖
     title: Pi 源码学习
     details: 开源 agent harness「pi」源码笔记，涵盖 pi-ai、pi-agent-core、pi-coding-agent、pi-tui 等核心包

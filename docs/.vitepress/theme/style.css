@@ -13,19 +13,19 @@
    浅色模式
    =========================================================================== */
 :root {
-  /* 品牌色 - Nord Frost Blue */
-  --vp-c-brand-1: #00bfff;
-  --vp-c-brand-2: #00a3d9;
+  /* 品牌色 - Nord Frost Blue（整体降一档亮度：#00bfff -> #00a3d9） */
+  --vp-c-brand-1: #00a3d9;
+  --vp-c-brand-2: #0080b8;
   --vp-c-brand-3: #4c566a;
   --vp-c-brand-soft: rgba(94, 129, 172, 0.14);
 
   /* 按钮 */
   --vp-button-brand-border: transparent;
   --vp-button-brand-text: #fff;
-  --vp-button-brand-bg: #00bfff;
+  --vp-button-brand-bg: #00a3d9;
   --vp-button-brand-hover-border: transparent;
   --vp-button-brand-hover-text: #fff;
-  --vp-button-brand-hover-bg: #00a3d9;
+  --vp-button-brand-hover-bg: #0080b8;
   --vp-button-brand-active-border: transparent;
   --vp-button-brand-active-text: #fff;
   --vp-button-brand-active-bg: #4c566a;
@@ -34,7 +34,7 @@
   --vp-home-hero-name-color: transparent;
   --vp-home-hero-name-background: linear-gradient(
     135deg,
-    #00bfff 0%,
+    #00a3d9 0%,
     #8fbcbb 100%
   );
   --vp-home-hero-image-background-image: linear-gradient(
@@ -142,6 +142,29 @@
 /* 表格行悬停 */
 .vp-doc tr:hover {
   background-color: var(--vp-c-brand-soft);
+}
+
+/* 引用块 - 浅灰底 + 主题蓝左边框 */
+.vp-doc blockquote {
+  padding: 0.5rem 1rem;
+  border-left: 4px solid var(--vp-c-brand-1);
+  border-radius: 4px;
+  background-color: #f2f3f5;
+}
+
+/* 深色模式：浅灰底换深灰底，避免刺眼 */
+.dark .vp-doc blockquote {
+  background-color: #262626;
+}
+
+/* 二级标题上边框 - 主题蓝 */
+.vp-doc h2 {
+  border-top-color: var(--vp-c-brand-1);
+}
+
+/* 分隔线（hr，即 Markdown 的 ---）- 主题蓝 */
+.vp-doc hr {
+  border-top-color: var(--vp-c-brand-1);
 }
 
 strong {
