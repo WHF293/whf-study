@@ -38,6 +38,10 @@ features:
     title: AI Plugin
     details: 以 obra/superpowers 为案例，从 0 到 1 搭建兼容 Claude Code / Codex / Cursor 等多平台的 AI 插件
     link: /ai-plugin/
+  - icon: 🧯
+    title: Agent 生产实践
+    details: 生产环境 Agent 踩坑实录：工具幻觉、上下文击穿、无限输出熔断，以及工具调用评测机制设计
+    link: /agent-production/
   - icon: 🖥️
     title: server-base
     details: 面向前端开发者的服务端基础笔记，微服务、分布式、Nginx、Redis、Kafka、MQ 到部署与 HTTP 演进

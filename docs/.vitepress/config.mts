@@ -29,6 +29,13 @@ export default defineConfig({
     "AI-base/00-目录索引.md": "AI-base/index.md",
     "server-base/00-目录索引.md": "server-base/index.md",
     "ai-plugin/00-目录索引.md": "ai-plugin/index.md",
+    "agent-production/00-目录索引.md": "agent-production/index.md",
+    "LlamaIndex/00-目录索引.md": "LlamaIndex/index.md",
+    "database-notes/00-目录索引.md": "database-notes/index.md",
+    "docker-notes/00-目录索引.md": "docker-notes/index.md",
+    "linux-notes/00-目录索引.md": "linux-notes/index.md",
+    "nginx-notes/00-目录索引.md": "nginx-notes/index.md",
+    "redis-notes/00-目录索引.md": "redis-notes/index.md",
   },
 
   // 主题配置
@@ -69,8 +76,10 @@ export default defineConfig({
               { text: "node-llm", link: "/node-llm/" },
               { text: "LangChain.js", link: "/langchainjs/" },
               { text: "LangGraph", link: "/langgraph/" },
+              { text: "LlamaIndex", link: "/LlamaIndex/" },
               { text: "DeepAgents", link: "/deepagents/" },
               { text: "AI Plugin 开发", link: "/ai-plugin/" },
+              { text: "Agent 生产实践", link: "/agent-production/" },
             ],
           },
         ],
@@ -106,6 +115,24 @@ export default defineConfig({
         items: [
           { text: "Python", link: "/python/" },
           { text: "server-base", link: "/server-base/" },
+          { text: "数据库", link: "/database-notes/" },
+          {
+            text: "部署运维",
+            items: [
+              {
+                text: "学习路线总览",
+                link: "/部署运维学习路线",
+              },
+              { text: "Linux", link: "/linux-notes/" },
+              { text: "Docker", link: "/docker-notes/" },
+              { text: "Nginx", link: "/nginx-notes/" },
+              { text: "Redis", link: "/redis-notes/" },
+              {
+                text: "金融业务架构总结",
+                link: "/金融业务架构认知总结",
+              },
+            ],
+          },
         ],
       },
     ],
@@ -1049,6 +1076,335 @@ export default defineConfig({
             {
               text: "16 - AI会取代我们吗",
               link: "/what-is-ai/16_AI会取代我们吗-它不懂孤独是什么意思",
+            },
+          ],
+        },
+      ],
+
+      "/agent-production/": [
+        {
+          text: "概览",
+          items: [{ text: "Agent 生产实践", link: "/agent-production/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - LLM 生产环境三大经典问题与应对",
+              link: "/agent-production/01-LLM生产环境三大经典问题与应对",
+            },
+            {
+              text: "02 - Agent 工具调用与回复质量评测机制设计",
+              link: "/agent-production/02-Agent工具调用与回复质量评测机制设计",
+            },
+          ],
+        },
+      ],
+
+      "/LlamaIndex/": [
+        {
+          text: "概览",
+          items: [{ text: "LlamaIndex 学习笔记", link: "/LlamaIndex/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 初识 LlamaIndex 与环境搭建",
+              link: "/LlamaIndex/01-初识LlamaIndex与环境搭建",
+            },
+            {
+              text: "02 - Document 与 Node 数据模型",
+              link: "/LlamaIndex/02-Document与Node数据模型",
+            },
+            {
+              text: "03 - 数据加载 Reader 全家桶",
+              link: "/LlamaIndex/03-数据加载Reader全家桶",
+            },
+            {
+              text: "04 - 文本切分 NodeParser 与 Transformations",
+              link: "/LlamaIndex/04-文本切分NodeParser与Transformations",
+            },
+            {
+              text: "05 - Embedding 嵌入模型",
+              link: "/LlamaIndex/05-Embedding嵌入模型",
+            },
+            {
+              text: "06 - 索引结构 VectorStoreIndex 与朋友们",
+              link: "/LlamaIndex/06-索引结构VectorStoreIndex与朋友们",
+            },
+            {
+              text: "07 - StorageContext 存储与持久化",
+              link: "/LlamaIndex/07-StorageContext存储与持久化",
+            },
+            {
+              text: "08 - 向量数据库集成",
+              link: "/LlamaIndex/08-向量数据库集成",
+            },
+            { text: "09 - Retriever 检索器", link: "/LlamaIndex/09-Retriever检索器" },
+            {
+              text: "10 - NodePostprocessor 后处理与重排",
+              link: "/LlamaIndex/10-NodePostprocessor后处理与重排",
+            },
+            {
+              text: "11 - QueryEngine 查询引擎",
+              link: "/LlamaIndex/11-QueryEngine查询引擎",
+            },
+            {
+              text: "12 - 响应合成与流式输出",
+              link: "/LlamaIndex/12-响应合成与流式输出",
+            },
+            {
+              text: "13 - ChatEngine 聊天引擎与记忆",
+              link: "/LlamaIndex/13-ChatEngine聊天引擎与记忆",
+            },
+            { text: "14 - 工具与 Agent", link: "/LlamaIndex/14-工具与Agent" },
+            {
+              text: "15 - Workflows 事件驱动工作流",
+              link: "/LlamaIndex/15-Workflows事件驱动工作流",
+            },
+            { text: "16 - 高级 RAG 模式", link: "/LlamaIndex/16-高级RAG模式" },
+            {
+              text: "17 - 可观测性与评估",
+              link: "/LlamaIndex/17-可观测性与评估",
+            },
+            {
+              text: "18 - 多模态与 LlamaParse",
+              link: "/LlamaIndex/18-多模态与LlamaParse",
+            },
+          ],
+        },
+      ],
+
+      "/database-notes/": [
+        {
+          text: "概览",
+          items: [{ text: "数据库学习笔记", link: "/database-notes/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 初见数据库：MySQL vs MongoDB",
+              link: "/database-notes/01-初见数据库MySQLvsMongoDB",
+            },
+            {
+              text: "02 - MySQL 入门：库表设计与 CRUD",
+              link: "/database-notes/02-MySQL入门库表设计与CRUD",
+            },
+            {
+              text: "03 - MongoDB 入门：集合文档与 CRUD",
+              link: "/database-notes/03-MongoDB入门集合文档与CRUD",
+            },
+            {
+              text: "04 - 索引：查询快慢的秘密",
+              link: "/database-notes/04-索引查询快慢的秘密",
+            },
+            { text: "05 - 事务与 ACID", link: "/database-notes/05-事务与ACID" },
+            {
+              text: "06 - 锁：乐观锁与悲观锁",
+              link: "/database-notes/06-锁乐观锁与悲观锁",
+            },
+            {
+              text: "07 - 高级查询：JOIN 与聚合",
+              link: "/database-notes/07-高级查询JOIN与聚合",
+            },
+            {
+              text: "08 - 关联建模与反范式",
+              link: "/database-notes/08-关联建模与反范式",
+            },
+            {
+              text: "09 - 分库分表：业务场景与拆分思路",
+              link: "/database-notes/09-分库分表业务场景与拆分思路",
+            },
+            {
+              text: "10 - 线上表结构变更：DDL 操作与规范",
+              link: "/database-notes/10-线上表结构变更DDL操作与规范",
+            },
+            {
+              text: "11 - 云数据库：微信云开发",
+              link: "/database-notes/11-云数据库微信云开发",
+            },
+            {
+              text: "12 - 运维常识：备份、连接池与慢查询",
+              link: "/database-notes/12-运维常识备份连接池与慢查询",
+            },
+          ],
+        },
+      ],
+
+      "/docker-notes/": [
+        {
+          text: "概览",
+          items: [{ text: "Docker 学习笔记", link: "/docker-notes/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 初见 Docker 与环境搭建",
+              link: "/docker-notes/01-初见Docker与环境搭建",
+            },
+            {
+              text: "02 - 镜像与容器常用命令",
+              link: "/docker-notes/02-镜像与容器常用命令",
+            },
+            {
+              text: "03 - Dockerfile 入门：打包自己的前端项目",
+              link: "/docker-notes/03-Dockerfile入门打包自己的前端项目",
+            },
+            {
+              text: "04 - 端口映射与数据卷",
+              link: "/docker-notes/04-端口映射与数据卷",
+            },
+            {
+              text: "05 - DockerCompose 多容器编排",
+              link: "/docker-notes/05-DockerCompose多容器编排",
+            },
+            {
+              text: "06 - 镜像优化与 dockerignore",
+              link: "/docker-notes/06-镜像优化与dockerignore",
+            },
+            {
+              text: "07 - 常用软件一键容器化",
+              link: "/docker-notes/07-常用软件一键容器化",
+            },
+            {
+              text: "08 - 容器网络基础",
+              link: "/docker-notes/08-容器网络基础",
+            },
+            {
+              text: "09 - 实战：Docker 部署一个完整网站",
+              link: "/docker-notes/09-实战Docker部署一个完整网站",
+            },
+          ],
+        },
+      ],
+
+      "/linux-notes/": [
+        {
+          text: "概览",
+          items: [{ text: "Linux 学习笔记", link: "/linux-notes/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 初见 Linux 与连接服务器",
+              link: "/linux-notes/01-初见Linux与连接服务器",
+            },
+            {
+              text: "02 - 文件与目录操作命令",
+              link: "/linux-notes/02-文件与目录操作命令",
+            },
+            {
+              text: "03 - 文本查看与编辑",
+              link: "/linux-notes/03-文本查看与编辑",
+            },
+            { text: "04 - 权限与用户", link: "/linux-notes/04-权限与用户" },
+            {
+              text: "05 - 进程与端口管理",
+              link: "/linux-notes/05-进程与端口管理",
+            },
+            {
+              text: "06 - 软件安装与环境变量",
+              link: "/linux-notes/06-软件安装与环境变量",
+            },
+            {
+              text: "07 - 打包压缩与文件传输",
+              link: "/linux-notes/07-打包压缩与文件传输",
+            },
+            {
+              text: "08 - 线上问题排查套路",
+              link: "/linux-notes/08-线上问题排查套路",
+            },
+          ],
+        },
+      ],
+
+      "/nginx-notes/": [
+        {
+          text: "概览",
+          items: [{ text: "Nginx 学习笔记", link: "/nginx-notes/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 初见 Nginx 与环境搭建",
+              link: "/nginx-notes/01-初见Nginx与环境搭建",
+            },
+            {
+              text: "02 - 配置文件结构与核心语法",
+              link: "/nginx-notes/02-配置文件结构与核心语法",
+            },
+            {
+              text: "03 - 静态网站部署",
+              link: "/nginx-notes/03-静态网站部署",
+            },
+            {
+              text: "04 - 反向代理与负载均衡",
+              link: "/nginx-notes/04-反向代理与负载均衡",
+            },
+            {
+              text: "05 - HTTPS 证书配置",
+              link: "/nginx-notes/05-HTTPS证书配置",
+            },
+            {
+              text: "06 - gzip、缓存与跨域配置",
+              link: "/nginx-notes/06-gzip缓存与跨域配置",
+            },
+            {
+              text: "07 - 日志查看与问题排查",
+              link: "/nginx-notes/07-日志查看与问题排查",
+            },
+            {
+              text: "08 - 实战部署一个完整的个人网站",
+              link: "/nginx-notes/08-实战部署一个完整的个人网站",
+            },
+          ],
+        },
+      ],
+
+      "/redis-notes/": [
+        {
+          text: "概览",
+          items: [{ text: "Redis 学习笔记", link: "/redis-notes/" }],
+        },
+        {
+          text: "正文",
+          items: [
+            {
+              text: "01 - 初见 Redis 与环境搭建",
+              link: "/redis-notes/01-初见Redis与环境搭建",
+            },
+            {
+              text: "02 - 五大数据类型与基础命令",
+              link: "/redis-notes/02-五大数据类型与基础命令",
+            },
+            {
+              text: "03 - 过期时间与 Key 管理",
+              link: "/redis-notes/03-过期时间与Key管理",
+            },
+            {
+              text: "04 - Node.js 连接 Redis",
+              link: "/redis-notes/04-Nodejs连接Redis",
+            },
+            {
+              text: "05 - 缓存实战：给接口提速",
+              link: "/redis-notes/05-缓存实战给接口提速",
+            },
+            {
+              text: "06 - 会话、点赞与排行榜",
+              link: "/redis-notes/06-会话点赞与排行榜",
+            },
+            {
+              text: "07 - 持久化与常用配置",
+              link: "/redis-notes/07-持久化与常用配置",
+            },
+            {
+              text: "08 - 实战：网站接入 Redis 完整流程",
+              link: "/redis-notes/08-实战网站接入Redis完整流程",
             },
           ],
         },
