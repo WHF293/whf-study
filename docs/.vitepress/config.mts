@@ -56,6 +56,19 @@ export default defineConfig({
       {
         text: "AI 相关",
         items: [
+          {
+            text: "langchain文档",
+            items: [
+              {
+                text: "langchain中文文档",
+                link: "https://github.com/WHF293/langchain-zhCN-docs",
+              },
+              {
+                text: "langchain官网文档",
+                link: "https://docs.langchain.com/oss/python/langchain/overview",
+              },
+            ],
+          },
           { text: "学习路线", link: "/ai-roadmap/" },
           {
             text: "知识科普",
@@ -1141,7 +1154,10 @@ export default defineConfig({
               text: "08 - 向量数据库集成",
               link: "/LlamaIndex/08-向量数据库集成",
             },
-            { text: "09 - Retriever 检索器", link: "/LlamaIndex/09-Retriever检索器" },
+            {
+              text: "09 - Retriever 检索器",
+              link: "/LlamaIndex/09-Retriever检索器",
+            },
             {
               text: "10 - NodePostprocessor 后处理与重排",
               link: "/LlamaIndex/10-NodePostprocessor后处理与重排",
