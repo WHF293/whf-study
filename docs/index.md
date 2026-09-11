@@ -12,6 +12,9 @@ hero:
     - theme: alt
       text: AI 学习路线推荐
       link: /ai-roadmap/
+    - theme: alt
+      text: langchain中文文档
+      link: https://github.com/WHF293/langchain-zhCN-docs
 
 features: 
   - icon: 🤖
