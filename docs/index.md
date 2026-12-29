@@ -69,4 +69,8 @@ features:
     title: React Native
     details: 以 Expo 为案例的 React Native 笔记，核心组件、导航、动画、原生能力到发布上架
     link: /ReactNative/
+  - icon: 🌊
+    title: RxJS
+    details: 前端视角的 RxJS 笔记，基础使用、搜索防抖/轮询/拖拽/请求缓存等实战场景到手写 mini-Observable 原理拆解
+    link: /rxjs/
 ---

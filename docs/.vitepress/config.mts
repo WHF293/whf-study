@@ -36,6 +36,7 @@ export default defineConfig({
     "linux-notes/00-目录索引.md": "linux-notes/index.md",
     "nginx-notes/00-目录索引.md": "nginx-notes/index.md",
     "redis-notes/00-目录索引.md": "redis-notes/index.md",
+    "rxjs/00-目录索引.md": "rxjs/index.md",
   },
 
   // 主题配置
@@ -120,6 +121,10 @@ export default defineConfig({
               { text: "React Native", link: "/ReactNative/" },
               { text: "KMP", link: "/KMP/" },
             ],
+          },
+          {
+            text: "响应式库",
+            items: [{ text: "RxJS", link: "/rxjs/" }],
           },
         ],
       },
@@ -766,6 +771,46 @@ export default defineConfig({
               text: "23 - 应用级事件总线与跨页面通信",
               link: "/ReactNative/23-应用级事件总线与跨页面通信",
             },
+          ],
+        },
+      ],
+
+      "/rxjs/": [
+        {
+          text: "概览",
+          items: [{ text: "RxJS 学习笔记", link: "/rxjs/" }],
+        },
+        {
+          text: "基础使用篇",
+          items: [
+            { text: "01 - 简介与响应式思维", link: "/rxjs/01-RxJS简介与响应式思维" },
+            { text: "02 - Observable 与 Observer", link: "/rxjs/02-Observable与Observer" },
+            { text: "03 - Subscription 与资源清理", link: "/rxjs/03-Subscription与资源清理" },
+            { text: "04 - 创建类操作符", link: "/rxjs/04-创建类操作符" },
+            { text: "05 - 转换类操作符", link: "/rxjs/05-转换类操作符" },
+            { text: "06 - 过滤类操作符", link: "/rxjs/06-过滤类操作符" },
+            { text: "07 - 合并类操作符", link: "/rxjs/07-合并类操作符" },
+            { text: "08 - 错误处理与重试", link: "/rxjs/08-错误处理与重试" },
+            { text: "09 - Subject 与多播", link: "/rxjs/09-Subject与多播" },
+            { text: "10 - 调度器 Scheduler", link: "/rxjs/10-调度器Scheduler" },
+            { text: "11 - 工具类与自定义操作符", link: "/rxjs/11-工具类操作符与自定义操作符" },
+          ],
+        },
+        {
+          text: "应用场景篇",
+          items: [
+            { text: "12 - 搜索防抖与竞态处理", link: "/rxjs/12-场景-搜索防抖与竞态处理" },
+            { text: "13 - 轮询与自动刷新", link: "/rxjs/13-场景-轮询与自动刷新" },
+            { text: "14 - 事件流与拖拽", link: "/rxjs/14-场景-事件流与拖拽" },
+            { text: "15 - 请求取消与缓存", link: "/rxjs/15-场景-请求取消与缓存" },
+            { text: "16 - React 集成 RxJS", link: "/rxjs/16-场景-React集成RxJS" },
+          ],
+        },
+        {
+          text: "实现原理篇",
+          items: [
+            { text: "17 - Observable 与操作符管道", link: "/rxjs/17-实现原理-Observable与操作符管道" },
+            { text: "18 - Subject 与调度器", link: "/rxjs/18-实现原理-Subject与调度器" },
           ],
         },
       ],
